@@ -10,9 +10,7 @@
   <a href="mailto:alanuszkiewicz@gmail.com"><img src="https://img.shields.io/badge/Email-B9A7FF?style=for-the-badge&logo=gmail&logoColor=1E1B4B" alt="Email"></a>
 </p>
 
-I'm a software engineer at **Galatea Associates**, building backend and AI systems. I'm studying for an MS in Computer Science at **Georgia Tech**, after a BA in Computer Science from **Boston University**.
-
-I like systems that are fast, dependable and honest about where their answers come from.
+I'm a financial software engineer at Galatea Associates, building backend and AI systems. I'm studying for an MS in Computer Science at Georgia Tech, after a BA in Computer Science from Boston University.
 
 ### 🏛️ Featured: [Alexandria](https://github.com/Aanuszkiewicz/Alexandria)
 
