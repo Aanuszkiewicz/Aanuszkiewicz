@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://akiewicz.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=2563FF&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+Alex+%F0%9F%91%8B;SWE+%40+Galatea+Associates;Backend+%26+AI+systems;Building+offline+AI+that+cites+its+sources" alt="Hi, I'm Alex. SWE @ Galatea Associates. Backend & AI systems.">
+    <img src="banner.svg" width="720" alt="Hi, I'm Alex. SWE @ Galatea Associates. Backend &amp; AI systems. Building offline AI that cites its sources.">
   </a>
 </p>
 
